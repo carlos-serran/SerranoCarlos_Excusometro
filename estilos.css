@@ -9,14 +9,14 @@ body {
 header {
     background-color: #111827;
     text-align: center;
-    padding: 60px 30px;
+    padding: 3.75rem 1.875rem;
     border-bottom: 2px solid #00ffcc;
 }
 
 header p {
     color: #00ffcc;
     font-weight: 700;
-    margin: 10px 0;
+    margin: 0.625rem 0;
     text-transform: uppercase;
     letter-spacing: 1px;
 }
@@ -24,14 +24,13 @@ header p {
 h1 {
     color: #ffffff;
     font-size: 4rem;
-    margin: 10px 0;
+    margin: 0.625rem 0;
     font-family: 'Orbitron', sans-serif;
     text-shadow: 0 0 10px #00ffcc;
 }
 
 nav {
     background-color: #1f293d;
-    /*text-align: center;*/
     padding: 1em;
     border-bottom: 1px solid #9d4edd;
     display: flex;
@@ -45,9 +44,7 @@ nav a, a {
     font-weight: 700;
     font-family: 'Orbitron', sans-serif;
     text-decoration: none;
-    /*margin: 0 12px;*/
 }
-
 
 nav a:hover, section a:hover, a:hover {
     color: #00ffcc;
@@ -63,8 +60,8 @@ main {
 
 section {
     background-color: #111827;
-    margin-bottom: 24px;
-    padding: 30px;
+    margin-bottom: 1.5rem;
+    padding: 1.875rem;
     border: 1px solid #1e293b;
 }
 
@@ -74,17 +71,17 @@ h2 {
     margin-top: 0;
     font-family: 'Orbitron', sans-serif;
     border-left: 4px solid #ff007f;
-    padding-left: 10px;
+    padding-left: 0.625rem;
 }
 
 p {
-    margin-bottom: 16px;
+    margin-bottom: 1rem;
 }
 
 .excusa {
     background-color: #1f293d;
-    padding: 20px;
-    margin-bottom: 16px;
+    padding: 1.25rem;
+    margin-bottom: 1rem;
     border-left: 3px solid #00ffcc;
 }
 
@@ -103,20 +100,20 @@ ul, ol {
 }
 
 li {
-    margin-bottom: 8px;
+    margin-bottom: 0.5rem;
 }
 
 footer {
     background-color: #111827;
     color: #00ffcc;
     text-align: center;
-    padding: 24px;
+    padding: 1.5rem;
     border-top: 2px solid #9d4edd;
 }
 
 footer p {
     font-weight: 700;
-    margin: 0;
+    margin: 0 0 0.5rem 0;
 }
 
 footer a:hover {
@@ -175,7 +172,7 @@ img {
     font-weight: 700;
     display: block;
     font-size: 0.85em;
-    margin-bottom: .3em;
+    margin-bottom: 0.3em;
     font-family: 'Orbitron', sans-serif;
 }
 
@@ -183,7 +180,7 @@ img {
     color: #ffffff;
     display: inline-block;
     background-color: #ff007f;
-    padding: .3em .6em;
+    padding: 0.3em 0.6em;
     border: 0.1em solid #00ffcc;
     font-weight: 700;
 }
@@ -192,8 +189,8 @@ img {
     display: inline-block;
     background-color: #ff007f;
     color: #ffffff;
-    padding: .3em .6em;
-    margin-left: .3em;
+    padding: 0.3em 0.6em;
+    margin-left: 0.3em;
     font-weight: 700;
     border: 0.1em solid #00ffcc;
 }
@@ -212,29 +209,32 @@ img {
     position: absolute;
     top: 1em;
     right: 1em;
-    background-color: crimson;
-    color: ghostwhite;
+    background-color: #ff007f;
+    color: #ffffff;
     padding: 0.4em 0.7em;
-    border: 0.15em solid ghostwhite;
+    border: 0.15em solid #00ffcc;
     font-weight: 700;
+    font-family: 'Orbitron', sans-serif;
 }
 
 .aviso-sistema {
     position: fixed;
     right: 1em;
     bottom: 1em;
-    background-color: #171717;
-    color: ghostwhite;
-    padding: .6em, 1em;
-    border: .1em solid ghostwhite;
+    background-color: #111827;
+    color: #00ffcc;
+    padding: 0.6em 1em;
+    border: 0.12em solid #00ffcc;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 0.85rem;
 }
 
 .foto-caso {
     width: 12em;
     float: left;
     margin-right: 1em;
-    margin-bottom: .5em;
-    border: .15em solid #171717;
+    margin-bottom: 0.5em;
+    border: 0.15em solid #00ffcc;
 }
 
 .error {
@@ -253,16 +253,19 @@ img {
 .campo > label, fieldset > legend {
     display: block;
     margin-bottom: 0.5em;
-    font-weight: bold;
+    font-weight: 700;
+    color: #00ffcc;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 0.9rem;
 }
 
 input[type="text"], input[type="email"], input[type="date"], select, textarea {
     width: 100%;
     box-sizing: border-box;
     padding: 0.8em;
-    background-color: ghostwhite;
-    color: #171717;
-    border: 0.12em solid #171717;
+    background-color: #1f293d;
+    color: #e2e8f0;
+    border: 0.12em solid #00ffcc;
     font: inherit;
 }
 
@@ -271,36 +274,69 @@ textarea {
 }
 
 input:focus, select:focus, textarea:focus {
-    outline: 0.2em solid yellow;
+    outline: 0.15em solid #ff007f;
     outline-offset: 0.15em;
 }
 
 fieldset.campo {
     padding: 1em;
-    border: .12em solid #171717;
+    border: 0.12em solid #9d4edd;
 }
 
-fieldset.campo label{
+fieldset.campo label {
     display: block;
     margin-bottom: 0.6em;
+    cursor: pointer;
+}
+
+.campo-check label {
+    display: flex;
+    align-items: center;
+    gap: 0.5em;
+    cursor: pointer;
 }
 
 .form-excusa button {
     display: inline-block;
-    padding: 0.8em 1.2em;
-    background-color: #171717;
-    color: yellow;
-    border: 0.12em solid #171717;
-    font: inherit;
-    font-weight: bold;
+    padding: 0.8em 1.4em;
+    background-color: #ff007f;
+    color: #ffffff;
+    border: 0.12em solid #00ffcc;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 0.95rem;
+    font-weight: 700;
     cursor: pointer;
+    margin-bottom: 1em;
+}
+
+.form-excusa button:hover {
+    background-color: #00ffcc;
+    color: #090a0f;
+}
+
+.mensaje-confirmacion {
+    background-color: #111827;
+    border: 0.15em solid #00ffcc;
+    padding: 3em 2em;
+    margin-top: 4em;
+    text-align: center;
+}
+
+.codigo-confirmacion {
+    display: inline-block;
+    background-color: #ff007f;
+    color: #ffffff;
+    padding: 0.4em 0.9em;
+    border: 0.1em solid #00ffcc;
+    font-family: 'Orbitron', sans-serif;
+    font-weight: 700;
 }
 
 @media (max-width: 48rem) {
     body {
-        padding-bottom: 3em;
+        padding-bottom: 3.5em;
     }
-    
+
     .panel-estado {
         flex-direction: column;
     }
@@ -315,7 +351,7 @@ fieldset.campo label{
     }
 
     h1 {
-        font-size: 2.5em;
+        font-size: 2.5rem;
     }
 
     header {
@@ -346,5 +382,3 @@ fieldset.campo label{
         text-align: center;
     }
 }
-/* % = son relativos a elemento padre */
-/* px = es relativo al root (el root = 16 puntos) se multiplica el pixel por 16 */

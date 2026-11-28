@@ -4,8 +4,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Sistema experimental para detectar excusas de alumnos">
-    <meta name="keywords" content="excusas, estudiantes, detector, excusometro">
+    <meta name="description" content="Sistema experimental para detectar y auditar excusas académicas">
+    <meta name="keywords" content="excusas, estudiantes, detector, excusometro, auditoria">
     <link rel="shortcut icon" href="img/robot-solid-full.svg" type="image/x-icon">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -13,191 +13,190 @@
         href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@500;700&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="estilos.css">
-    <title>Excusometro</title>
+    <title>Excusómetro Molón | Unidad de Auditoría</title>
 </head>
 
 <body>
     <header>
-        <h1 id="home">Excusometro molon</h1>
-        <p>Excusas que necesitan supervisión profesional</p>
+        <h1 id="home">Excusómetro Molón</h1>
+        <p>Unidad de auditoría para excusas que requieren supervisión profesional</p>
     </header>
 
     <nav>
         <a href="#que-hacemos">¿Qué hacemos?</a>
         <a href="#archivo">Archivo</a>
         <a href="#protocolo">Protocolo</a>
+        <a href="#registro">Registrar excusa</a>
         <a href="#comoFunciona">¿Cómo funciona?</a>
         <a href="#estado">Estado</a>
-        <a href="#registro">Registrar excusa</a>
     </nav>
 
     <main>
 
         <section id="que-hacemos">
             <h2>¿Qué hacemos?</h2>
-            <p>Analizamos excusas académicas con una tecnología que nadie ha podido verificar.</p>
+            <p>Analizamos excusas académicas de última hora mediante algoritmos experimentales de detección de humo.</p>
             <ul>
-                <li>Se me cerró VirtualBox sin guardar</li>
-                <li>Me quedé sin batería justo al enviarlo</li>
-                <li>Pensaba que la entrega era el lunes</li>
-                <li>Mi compañero tenía la versión final</li>
-                <li>El wifi de la biblioteca no funcionaba</li>
+                <li>Se me cerró VirtualBox sin guardar justo antes de exportar</li>
+                <li>Me quedé sin batería en el portátil al pulsar el botón de entrega</li>
+                <li>Pensaba que el plazo en Moodle cerraba el lunes siguiente</li>
+                <li>Mi compañero tenía la versión definitiva en su pendrive</li>
+                <li>El wifi de la biblioteca se cayó únicamente en mi mesa</li>
             </ul>
-            <a href="#home">Home</a>
+            <a href="#home">Volver arriba</a>
         </section>
-
 
         <section id="archivo">
             <h2>Archivo de excusas clásicas</h2>
 
             <p>
-                Tras varios cursos de observación en clase, estas son las especies
-                que más se repiten:
+                Tras varios cursos de vigilancia en el aula, estos son los expedientes
+                más recurrentes en época de entregas:
             </p>
 
             <article class="excusa">
-                <h3>La máquina virtual no arrancaba</h3>
-                <p>Se usa cuando la práctica no se puede demostrar.</p>
+                <h3>El pantallazo azul de VirtualBox a las 23:58</h3>
+                <p>Fallo técnico inexplicable que aparece exactamente dos minutos antes del cierre de la tarea.</p>
                 <a href="paginas/expediente.html">Abrir expediente</a>
             </article>
 
-
             <article class="excusa">
-                <h3>Se me cerró el ordenador y perdí todo</h3>
-                <p>Frase que aparece siempre una hora antes de la entrega.</p>
+                <h3>El commit fantasma que nunca subió a GitHub</h3>
+                <p>El alumno asegura haber hecho git push en clase, pero el repositorio sigue intacto desde octubre.</p>
             </article>
 
-
             <article class="excusa">
-                <h3>Entregué la versión equivocada</h3>
-                <p>Explicación flexible: sirve para cualquier error de archivo.</p>
+                <h3>El archivo corrupto en formato desconocido</h3>
+                <p>Entrega estratégica de un fichero ilegible para ganar 24 horas adicionales de margen.</p>
             </article>
 
-            <a href="#home">Home</a>
+            <a href="#home">Volver arriba</a>
         </section>
-
 
         <section id="protocolo">
             <h2>Protocolo de análisis</h2>
 
             <p>
-                Cada excusa recibida pasa por estos pasos antes de recibir un veredicto:
+                Cada excusa recibida atraviesa estas fases antes de recibir su veredicto oficial:
             </p>
 
             <ol>
-                <li>Anotar la hora exacta en la que se presenta la excusa.</li>
-                <li>Comprobar si menciona batería, wifi, máquina virtual o versión equivocada.</li>
-                <li>Medir cuántos detalles innecesarios incluye.</li>
-                <li>Comparar la excusa con las ya archivadas.</li>
-                <li>Dictar un veredicto sin ninguna base oficial.</li>
+                <li>Registrar el minuto exacto en el que llega el mensaje por Moodle.</li>
+                <li>Comprobar si menciona batería, wifi, máquina virtual o repositorio.</li>
+                <li>Contabilizar cuántos detalles técnicos innecesarios incluye el relato.</li>
+                <li>Cruzar la coartada con los casos históricos ya archivados.</li>
+                <li>Emitir un dictamen definitivo sin margen de apelación.</li>
             </ol>
 
-            <a href="#home">Home</a>
+            <a href="#home">Volver arriba</a>
         </section>
 
         <section id="registro">
             <h2>Procedimiento para el registro de una excusa</h2>
-            <p>Por favor ingresa los datos del incidente para registrar y evaluar el supuesto caso</p>
-            <form action="paginas/recibida.html" class="form-excusa">
+            <p>Introduce los datos del incidente para registrar y evaluar tu caso en el sistema.</p>
+            <form action="paginas/recibida.html" method="get" class="form-excusa">
                 <div class="campo">
-                    <label for="nombre">Nombre:</label>
-                    <input id="nombre" type="text" required minlength="2" max="50">
+                    <label for="nombre">Nombre del sospechoso:</label>
+                    <input id="nombre" name="nombre" type="text" required minlength="2" maxlength="50"
+                        placeholder="Ej. Carlos Serrano">
                 </div>
                 <div class="campo">
-                    <label for="email">Email:</label>
-                    <input id="email" type="email" required>
+                    <label for="email">Correo electrónico académico:</label>
+                    <input id="email" name="email" type="email" required placeholder="alumno@centro.edu">
                 </div>
                 <div class="campo">
-                    <label for="fecha">Fecha</label>
-                    <input id="fecha" type="date" required>
+                    <label for="fecha">Fecha del supuesto incidente:</label>
+                    <input id="fecha" name="fecha" type="date" required>
                 </div>
                 <div class="campo">
-                    <label for="drama">Nivel de Dramatismo Puro y Duro</label>
+                    <label for="drama">Nivel de dramatismo declarado:</label>
                     <select name="drama" id="drama" required>
-                        <option value="">Selecciona un Nivel</option>
-                        <option value="bajo">Show</option>
-                        <option value="medio">Dramatismo</option>
-                        <option value="alto">Rey/Reina del Drama</option>
+                        <option value="">Selecciona un nivel</option>
+                        <option value="bajo">Nivel 1 · Contratiempo leve</option>
+                        <option value="medio">Nivel 2 · Tragedia informática</option>
+                        <option value="alto">Nivel 3 · Catástrofe cinematográfica</option>
                     </select>
                 </div>
                 <fieldset class="campo">
-                    <legend>Categoria de las excusas</legend>
-                    <label for="">
-                        <input type="radio" name="categoria" value="tecnica" required>
-                        Show tecnico
-                        <input type="radio" name="categoria" value="misterio" required>
-                        Drama misterioso
-                        <input type="radio" name="categoria" value="organizacion" required>
-                        Excusa de organización
+                    <legend>Categoría de la excusa</legend>
+                    <label for="cat-tecnica">
+                        <input type="radio" id="cat-tecnica" name="categoria" value="tecnica" required>
+                        Fallo técnico inexplicable
+                    </label>
+                    <label for="cat-misterio">
+                        <input type="radio" id="cat-misterio" name="categoria" value="misterio" required>
+                        Misterio paranormal en la red
+                    </label>
+                    <label for="cat-organizacion">
+                        <input type="radio" id="cat-organizacion" name="categoria" value="organizacion" required>
+                        Confusión de calendario o versión
                     </label>
                 </fieldset>
                 <div class="campo campo-check">
-                    <label for="">
-                        <input type="checkbox" name="declaracion" required>
-                        Confirmo que esta es mi version de los hechos
+                    <label for="declaracion">
+                        <input type="checkbox" id="declaracion" name="declaracion" value="confirmado" required>
+                        Confirmo bajo mi responsabilidad que esta es mi versión oficial de los hechos
                     </label>
                 </div>
                 <div class="campo">
-                    <label for="excusa">Declaración completa</label>
-                    <textarea name="excusa" id="excusa" rows="6" minlength="20" maxlength="500" required></textarea>
+                    <label for="excusa">Declaración detallada de los hechos:</label>
+                    <textarea name="excusa" id="excusa" rows="6" minlength="20" maxlength="500" required
+                        placeholder="Describe con precisión qué ocurrió con tu entrega (mínimo 20 caracteres)..."></textarea>
                 </div>
                 <button type="submit">Validar excusa</button>
             </form>
-            <a href="#home">Home</a>
+            <a href="#home">Volver arriba</a>
         </section>
 
-
-        <section class="como">
-            <h2 id="comoFunciona">¿Cómo funciona?</h2>
-            <p>Recibimos la excusa, la estudiamos y emitimos un veredicto.</p>
+        <section id="comoFunciona" class="como">
+            <h2>¿Cómo funciona?</h2>
+            <p>Recibimos la coartada, auditamos las pruebas digitales y calculamos su índice de credibilidad.</p>
             <ol>
-                <li>Recibir la excusa</li>
-                <li>Comprobar su nivel de drama</li>
-                <li>Buscar contradicciones sospechosas</li>
-                <li>Calcular su credibilidad</li>
-                <li>Emitir el veredicto final</li>
+                <li>Recepción de la excusa en el terminal</li>
+                <li>Medición automática del nivel de drama</li>
+                <li>Búsqueda de contradicciones técnicas</li>
+                <li>Cálculo del porcentaje de credibilidad</li>
+                <li>Publicación del veredicto final</li>
             </ol>
 
-            <a href="#home">Home</a>
+            <a href="#home">Volver arriba</a>
         </section>
-
 
         <section id="estado">
             <div class="panel-estado">
                 <div class="dato-estado">
                     <span class="etiqueta">Expedientes</span>
-                    <span class="valor">Abiertos</span>
+                    <span class="valor">Abiertos: 42</span>
                 </div>
                 <div class="dato-estado">
                     <span class="etiqueta">Expedientes</span>
-                    <span class="valor">Cerrados</span>
+                    <span class="valor">Cerrados: 108</span>
                 </div>
             </div>
             <h2>Estado del sistema</h2>
-            <p>Sistema preparado para recibir excusas.</p>
+            <p>Terminal operativo y preparado para auditar nuevas entregas tardías.</p>
             <ul>
-                <li>Funcionando correctamente defectuoso</li>
-                <li>Las excusas recibidas están llenas equivocadamente</li>
-                <li>Credibilidad de las excusas poco fiable</li>
-                <li>Cantidad de excusas superior al almacenamiento máximo</li>
-                <li>Todas las excusas tienen un registro exitoso</li>
+                <li>Motor de detección funcionando en modo vigilancia activa</li>
+                <li>Base de datos de coartadas sincronizada con el servidor</li>
+                <li>Índice medio de credibilidad actual: críticamente bajo</li>
+                <li>Almacenamiento de evidencias al 94% de su capacidad</li>
+                <li>Todos los registros quedan archivados con marca de tiempo</li>
             </ul>
 
-            <a href="#home">Home</a>
+            <a href="#home">Volver arriba</a>
         </section>
 
     </main>
 
     <footer>
-        <p>Instituto de análisis de excusas académicas. Desde 2026</p>
+        <p>Instituto de Análisis de Excusas Académicas · Desde 2026</p>
         <a href="https://github.com/carlos-serran/SerranoCarlos_Excusometro/tree/desarrollo" target="_blank">Código
             fuente en GitHub</a>
     </footer>
     <div class="aviso-sistema">
-        Sistema esta funcionando - Vigilancia funcionando
+        Sistema activo · Vigilancia en curso
     </div>
 
 </body>
 
 </html>
-
